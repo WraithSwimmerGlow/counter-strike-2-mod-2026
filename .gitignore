@@ -1,0 +1,6 @@
+# 3gtr-b423ef
+*.gem
+luac.out
+target/
+.bundle/
+# v89k-f4ef
