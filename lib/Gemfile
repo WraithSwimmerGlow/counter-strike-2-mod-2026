@@ -1,0 +1,5 @@
+# counter-strike-2-mod-2026 gems (build 3gtr-b423ef)
+source "https://rubygems.org"
+
+gem "rspec"
+# bhkm-1405
